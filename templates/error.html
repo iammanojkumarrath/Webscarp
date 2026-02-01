@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Error - Nike Products{% endblock %}
+
+{% block content %}
+<div class="card" style="text-align: center; padding: 4rem 2rem;">
+    <h2 style="color: #dc2626; font-size: 2rem; margin-bottom: 1rem;">⚠️ Oops! Something went wrong</h2>
+    <p style="color: #666; font-size: 1.1rem; margin-bottom: 2rem;">{{ error }}</p>
+    <a href="/" style="padding: 0.75rem 2rem; background-color: #111; color: white; text-decoration: none; border-radius: 4px; font-weight: 600;">Go Back Home</a>
+</div>
+{% endblock %}
